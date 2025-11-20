@@ -1,0 +1,106 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+*.pem
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code related
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+/out/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Android specific
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/gradle-wrapper.jar
+/android/gradle/wrapper/gradle-wrapper.jar
+/android/local.properties
+
+# iOS specific
+/ios/Pods/
+/ios/Runner.xcworkspace/
+/ios/Runner/GeneratedPluginRegistrant.*
+/ios/build/
+/ios/Flutter/Flutter.framework/
+/ios/Flutter/Flutter.podspec
+
+# Windows specific
+/windows/flutter/ephemeral/
+/windows/flutter/generated_plugin_registrant.cc
+/windows/flutter/generated_plugins.cmake
+/windows/runner/Debug/
+/windows/runner/Release/
+
+# Linux specific
+/linux/flutter/ephemeral/
+/linux/flutter/generated_plugin_registrant.cc
+/linux/flutter/generated_plugins.cmake
+
+# macOS specific
+/macos/Flutter/Flutter.framework/
+/macos/Flutter/GeneratedPluginRegistrant.swift
+/macos/Runner/GeneratedPluginRegistrant.*
+/macos/build/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Testing
+*.test_results
+*.test_report
+
+# Hive database files
+*.hive
+*.lock
+hive_data/
+
+# Local development data
+dev_data/
+test_data/
+
+# Log files
+logs/
+*.log
